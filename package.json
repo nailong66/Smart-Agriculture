@@ -1,0 +1,9 @@
+{
+  "name": "tea-garden-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite --host 0.0.0.0", "build": "vite build" },
+  "dependencies": { "vue": "^3.5.13", "echarts": "^5.6.0", "lucide-vue-next": "^0.468.0" },
+  "devDependencies": { "vite": "^6.1.0", "@vitejs/plugin-vue": "^5.2.1", "sharp": "^0.33.5", "playwright": "^1.51.0" }
+}

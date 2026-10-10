@@ -1,0 +1,243 @@
+.topbar--diagnosis{background:linear-gradient(110deg,#062833,#08313a 60%,#062431)}
+.topbar--diagnosis nav button svg{display:block;width:17px;height:17px}
+.topbar--diagnosis nav button.active{background:linear-gradient(135deg,#238958,#15664d);border-color:#75f1c0;color:#e7fff2}
+.diagnosis-page{--d-text:#182844;--d-muted:#667b94;--d-green:#2c9369;color:var(--d-text);background:linear-gradient(120deg,#f5faff,#edf6fc);display:grid;grid-template-columns:190px minmax(0,1fr);min-height:calc(100vh - 64px);font-size:14px;line-height:1.5}
+.diagnosis-page button{color:inherit;filter:none}
+.diagnosis-page button:focus-visible,.diagnosis-page input:focus-visible,.diagnosis-page select:focus-visible,.diagnosis-page textarea:focus-visible{outline:2px solid #49bb92;outline-offset:3px}
+.diagnosis-page small{color:var(--d-muted)}
+.diagnosis-page h2{font-size:19px;font-weight:700;color:#172740}
+.diagnosis-page h3{font-size:16px;font-weight:700}
+.diagnosis-sidebar{border-right:1px solid #e1ebf3;background:linear-gradient(150deg,#fbfdff,#f1f8fd);padding:23px 8px;display:flex;flex-direction:column;gap:12px}
+.diagnosis-sidebar>h2{padding:4px 7px;font-size:17px;white-space:normal}
+.diagnosis-sidebar nav{display:flex;flex-direction:column;gap:5px}
+.diagnosis-sidebar nav button{display:flex;align-items:center;gap:14px;background:transparent;border-radius:8px;padding:13px 16px;text-align:left;color:#526884;font-size:14px;white-space:nowrap}
+.diagnosis-sidebar nav svg{color:#8191b0;width:20px;height:20px;flex-shrink:0}
+.diagnosis-sidebar nav button:hover{background:#e8f2f6}
+.diagnosis-sidebar nav button.active{background:linear-gradient(115deg,#c9f2e4,#bff0de);color:#247e5c;font-weight:600}
+.diagnosis-sidebar nav button.active svg{color:#2d9470}
+.diagnosis-side-divider{height:1px;background:#e4edf4;margin:9px 14px}
+.diagnosis-side-note{margin-top:auto;padding:40px 12px 12px;display:flex;flex-direction:column;align-items:center;gap:7px;color:#8b9faf;font-size:11px}
+.diagnosis-side-note svg{color:#61b89b;width:24px;height:24px}
+.diagnosis-side-note strong{font-weight:500;color:#6a8e88}
+.diagnosis-content{padding:14px 14px 22px;min-width:0;max-width:1900px;width:100%;margin:0 auto}
+.diagnosis-top{display:grid;grid-template-columns:minmax(380px,.68fr) minmax(570px,1.04fr);gap:13px;align-items:stretch}
+.diagnosis-card{background:#ffffffed;border:1px solid #f4f8fc;border-radius:12px;padding:14px;box-shadow:0 4px 20px #274d7504;min-width:0}
+.diagnosis-card-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:35px;margin-bottom:12px}
+.diagnosis-card-heading h2{display:flex;align-items:center;gap:12px}
+.diagnosis-card-heading h2>b{display:inline-grid;place-items:center;width:31px;height:31px;flex-shrink:0;border-radius:50%;background:linear-gradient(140deg,#36a475,#217b57);color:white;font-size:23px;line-height:1;font-weight:500;box-shadow:inset 0 1px 1px #ffffff40}
+.diagnosis-tabs{display:flex;gap:6px;margin-bottom:15px}
+.diagnosis-tabs button{flex:1;background:#f0f5fa;color:#617491;border:1px solid transparent;border-radius:7px;padding:8px 8px;font-size:13px;font-weight:500;white-space:nowrap}
+.diagnosis-tabs button:hover{background:#e6f2ec}
+.diagnosis-tabs button.active{background:linear-gradient(120deg,#359b71,#27875e);color:#fff;box-shadow:inset 0 1px 3px #ffffff20}
+.diagnosis-file-input{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);white-space:nowrap}
+.diagnosis-upload-zone{position:relative;height:210px;border:1.5px dashed #c7d7e8;border-radius:9px;background:linear-gradient(135deg,#fcfeff,#f7fbff);overflow:hidden;transition:border-color .2s,background .2s}
+.diagnosis-upload-zone.dragging{border-color:#2aaa7b;background:#e9f9ef}
+.diagnosis-upload-button{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;width:100%;height:100%;background:transparent;padding:10px;color:#21314d}
+.diagnosis-upload-button strong{font-size:16px}
+.diagnosis-upload-button>span:not(.diagnosis-cloud){font-size:13px;color:#5e7390}
+.diagnosis-upload-button>small{font-size:11px;color:#9aaec1}
+.diagnosis-cloud{position:relative;display:grid;place-items:center;width:78px;height:66px;margin-bottom:1px}
+.diagnosis-cloud svg:first-child{width:69px;height:69px;color:#37af88;fill:#3aae85;stroke-width:1.3}
+.diagnosis-cloud svg:last-child{position:absolute;width:34px;height:34px;color:white;top:24px;stroke-width:2.6}
+.diagnosis-upload-preview{display:block;width:100%;height:100%;object-fit:contain;padding:7px 7px 34px}
+.diagnosis-upload-toolbar{position:absolute;left:0;right:0;bottom:0;background:#eaf4f1e8;display:flex;align-items:center;gap:8px;padding:5px 8px;font-size:11px}
+.diagnosis-upload-toolbar>span{flex:1;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;color:#527569}
+.diagnosis-upload-toolbar>button{background:transparent;color:#24845f;padding:1px 4px;font-size:11px}
+.diagnosis-upload-toolbar svg{width:16px;height:16px}
+.diagnosis-upload-list{display:flex;gap:6px;margin-top:8px;overflow:auto;padding-bottom:2px}
+.diagnosis-upload-list button{position:relative;border:2px solid transparent;border-radius:5px;padding:0;background:#eef4f7;flex-shrink:0}
+.diagnosis-upload-list button.active{border-color:#38a677}
+.diagnosis-upload-list img{width:45px;height:44px;object-fit:cover;display:block;border-radius:3px}
+.diagnosis-upload-list small{position:absolute;bottom:0;right:0;background:#164731;color:white;padding:0 3px;font-size:9px}
+.diagnosis-upload-action{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:9px}
+.diagnosis-upload-action small{font-size:11px}
+.diagnosis-error{font-size:11px;color:#d65748;margin-top:7px;line-height:1.6}
+.diagnosis-example-heading{display:flex;align-items:center;justify-content:space-between;margin:18px 0 10px;font-size:13px}
+.diagnosis-example-heading>span{font-size:10px;color:#96a9b8}
+.diagnosis-examples{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.diagnosis-examples button{background:transparent;padding:0;min-width:0}
+.diagnosis-examples img{width:100%;height:89px;display:block;object-fit:cover;border-radius:6px;border:2px solid transparent}
+.diagnosis-examples button:hover img,.diagnosis-examples button.selected img{border-color:#3dab81;box-shadow:0 0 0 2px #67d3a526}
+.diagnosis-examples span{display:block;text-align:center;font-size:12px;white-space:nowrap;margin-top:6px}
+.diagnosis-demo-tag{display:inline-block;background:#edf7f2;color:#409174;border:1px solid #d6ecdf;border-radius:999px;padding:3px 8px;font-size:10px;white-space:nowrap;font-weight:400}
+.diagnosis-result-main{display:grid;grid-template-columns:.85fr 1fr;gap:13px;margin-bottom:12px}
+.diagnosis-result-image{position:relative;min-width:0;height:241px;border-radius:8px;overflow:hidden;padding:0;background:#eef6eb}
+.diagnosis-result-image img{display:block;width:100%;height:100%;object-fit:cover}
+.diagnosis-result-image>span{position:absolute;bottom:9px;right:9px;background:#163422b5;color:white;display:flex;align-items:center;gap:4px;font-size:10px;border-radius:5px;padding:5px 7px;opacity:0;transition:opacity .2s}
+.diagnosis-result-image:hover>span{opacity:1}
+.diagnosis-result-image svg{width:13px;height:13px}
+.diagnosis-result-summary{padding:15px 16px;border-radius:8px;background:linear-gradient(135deg,#fff0f1,#fdf3f4);min-width:0}
+.diagnosis-result-label{display:flex;align-items:center;gap:15px;font-size:16px;margin-bottom:10px}
+.diagnosis-result-label>span{font-size:12px;line-height:1;background:#f37c73;color:#fff;padding:6px 16px;border-radius:5px;font-weight:500}
+.diagnosis-result-summary h3{font-size:27px;font-weight:700;margin-bottom:3px}
+.diagnosis-confidence{font-size:20px;color:#526985;display:flex;align-items:baseline;gap:4px;margin:3px 0 12px;white-space:nowrap}
+.diagnosis-confidence>strong{font-size:37px;color:#f44740;font-weight:700;line-height:1.3}
+.diagnosis-description{font-size:14px;color:#5c7090;line-height:1.85}
+.diagnosis-result-summary.healthy{background:linear-gradient(135deg,#eafaef,#f2fbf5)}
+.diagnosis-result-summary.healthy .diagnosis-result-label>span{background:#42a47c}
+.diagnosis-result-summary.healthy .diagnosis-confidence>strong{color:#2b9b6d}
+.diagnosis-result-summary.pest{background:linear-gradient(135deg,#f3f0fe,#f8f5fe)}
+.diagnosis-result-summary.pest .diagnosis-result-label>span{background:#9580d1}
+.diagnosis-result-summary.pest .diagnosis-confidence>strong{color:#7552bd}
+.diagnosis-analysis-tools{display:grid;grid-template-columns:1fr 1fr 1fr 1.35fr;gap:8px}
+.diagnosis-analysis-tile,.diagnosis-similar{background:linear-gradient(135deg,#fbfdff,#f5faff);border:1px solid #edf3f8;border-radius:7px;padding:7px;min-width:0;text-align:left}
+.diagnosis-analysis-tile strong,.diagnosis-similar>strong{display:block;font-size:13px;margin-bottom:5px;color:#24334e;font-weight:600}
+.diagnosis-analysis-tile>img{width:100%;height:110px;object-fit:cover;display:block;border-radius:5px}
+.diagnosis-similar>div{display:flex;align-items:center;gap:5px;padding-top:2px}
+.diagnosis-similar>div>button{padding:0;flex:1;min-width:0;background:transparent}
+.diagnosis-similar img{width:100%;height:74px;object-fit:cover;display:block;border-radius:5px}
+.diagnosis-similar button>span{font-size:10px;text-align:center;display:block;margin-top:5px}
+.diagnosis-similar .diagnosis-case-next{flex:0 0 12px;color:#92a6bd}
+.diagnosis-case-next svg{width:14px;height:14px}
+.diagnosis-no-analysis{display:flex;height:110px;align-items:center;justify-content:center;flex-direction:column;gap:8px;background:#eef4f8;border-radius:5px;color:#9ab0bc}
+.diagnosis-no-analysis svg{width:26px;height:26px}
+.diagnosis-no-analysis small{font-size:10px;color:#97aab8}
+.diagnosis-pending{min-height:384px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:13px;background:#f6fafc;border:1px dashed #d6e5ee;border-radius:9px;padding:30px}
+.diagnosis-pending>svg{width:48px;height:48px;color:#46a582;stroke-width:1.3}
+.diagnosis-pending p{font-size:13px;color:#7890a5}
+.diagnosis-demo-message{font-size:11px;line-height:1.6;color:#65816f;background:#eff8f1;padding:8px 10px;margin-bottom:10px;border-radius:5px}
+.diagnosis-bottom{display:grid;grid-template-columns:1.02fr .89fr 1.18fr;gap:13px;margin-top:13px;align-items:stretch}
+.diagnosis-candidate-table{border-radius:9px;overflow:hidden;background:#fff}
+.diagnosis-candidate-head,.diagnosis-candidate-row{display:grid;grid-template-columns:38px minmax(0,1fr) 103px;gap:8px;align-items:center;padding:9px 10px}
+.diagnosis-candidate-head{background:#f0f6fa;font-size:13px;color:#4e6582;padding-top:9px;padding-bottom:9px}
+.diagnosis-candidate-row{border-bottom:1px solid #f1f5f8;min-height:61px}
+.diagnosis-candidate-row:last-child{border:0}
+.diagnosis-rank{display:grid;place-items:center;border-radius:50%;width:26px;height:26px;font-size:17px;background:#e7ecf3;color:#56627e}
+.rank-1{background:#f8453e;color:white}.rank-2{background:#ff9d21;color:white}.rank-3{background:#51a2fa;color:white}
+.diagnosis-candidate-name{display:flex;align-items:center;gap:10px;min-width:0}
+.diagnosis-candidate-name img{height:42px;width:42px;object-fit:cover;border-radius:5px;flex-shrink:0}
+.diagnosis-candidate-name strong{font-size:14px;white-space:nowrap;font-weight:600}
+.diagnosis-candidate-score{font-size:15px;color:#66788f}
+.diagnosis-candidate-score.first{color:#f45048;font-weight:600}
+.diagnosis-progress{display:block;width:100%;height:7px;background:#edf2f8;border-radius:9px;margin-top:4px;overflow:hidden}
+.diagnosis-progress>i{display:block;height:100%;border-radius:9px;background:#99acc5}
+.first .diagnosis-progress>i{background:linear-gradient(90deg,#fb534c,#fa998c)}
+.diagnosis-conditions .diagnosis-tabs{margin-bottom:20px}
+.diagnosis-conditions .diagnosis-tabs button{font-size:13px;padding:8px 5px}
+.diagnosis-environment-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px 14px;padding:0 5px 7px;margin-bottom:27px}
+.diagnosis-environment-grid>div{display:flex;align-items:center;gap:10px;min-width:0}
+.diagnosis-condition-icon{display:grid;place-items:center;width:48px;height:51px;border-radius:8px;flex-shrink:0}
+.diagnosis-condition-icon.red{background:#fff1f2;color:#fa4e4b}
+.diagnosis-condition-icon.blue{background:#edf7ff;color:#46a8f1}
+.diagnosis-condition-icon.green{background:#e7fbf1;color:#329d76}
+.diagnosis-condition-icon svg{width:30px;height:30px}
+.diagnosis-environment-grid small{display:block;font-size:12px;color:#7d8ca1;margin-bottom:3px}
+.diagnosis-environment-grid strong{display:block;font-size:20px;font-weight:600;white-space:nowrap}
+.diagnosis-risk-box{padding:13px 13px 14px;background:linear-gradient(135deg,#fff2f3,#fff5f5);border-radius:8px}
+.diagnosis-risk-box>h3{display:flex;align-items:center;gap:7px;color:#ee5851;font-size:14px}
+.diagnosis-risk-box svg{width:18px;height:18px;flex-shrink:0}
+.diagnosis-risk-box h3>span{font-size:10px;font-weight:400;margin-left:auto;border:1px solid #f8c9c3;border-radius:999px;padding:1px 7px}
+.diagnosis-risk-box p{font-size:12px;line-height:1.85;color:#63798f;padding-left:25px;margin-top:7px}
+.diagnosis-risk-box.low{background:#eefaf2}.diagnosis-risk-box.low h3{color:#2c9869}.diagnosis-risk-box.low h3>span{border-color:#a9dfbe}
+.diagnosis-risk-box.medium{background:#fff9ee}.diagnosis-risk-box.medium h3{color:#d29838}.diagnosis-risk-box.medium h3>span{border-color:#f2d9ab}
+.diagnosis-forecast{height:173px;margin-bottom:19px;text-align:center}
+.diagnosis-forecast .chart{height:155px;min-height:0}
+.diagnosis-forecast>small{font-size:10px;color:#92a4b2}
+.diagnosis-green-button{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:#2e966b;border:1px solid #298f64;border-radius:6px;color:white!important;padding:7px 15px;font-size:12px;font-weight:600;white-space:nowrap;box-shadow:0 2px 4px #238c6210;transition:background-color .16s ease,border-color .16s ease}
+.diagnosis-green-button:hover{background-color:#28865f;border-color:#247d58;filter:none}
+.diagnosis-green-button svg{width:15px;height:15px}
+.diagnosis-advice .diagnosis-card-heading{gap:7px}
+.diagnosis-advice-tabs{gap:5px;margin-bottom:8px}
+.diagnosis-advice-tabs button{font-size:12px;padding:9px 5px}
+.diagnosis-advice-tabs button.active{background:#ebfcf2;color:#2b9165;border-color:#d5f4e0;box-shadow:inset 0 -2px 0 #6fc697;border-radius:7px 7px 0 0;font-weight:600}
+.diagnosis-advice-rows{display:flex;flex-direction:column;gap:6px}
+.diagnosis-advice-rows>div{display:grid;grid-template-columns:49px 74px minmax(0,1fr);gap:8px;align-items:center;min-height:49px;background:#f7fafc;border-radius:7px;padding-right:9px}
+.diagnosis-advice-icon{display:grid;place-items:center;width:49px;height:49px;background:#eafbf4;color:#2d9f6d;border-radius:7px}
+.diagnosis-advice-icon svg{width:28px;height:28px;stroke-width:1.8}
+.diagnosis-advice-rows>div:nth-child(2) .diagnosis-advice-icon{color:#a455ee;background:#f7efff}
+.diagnosis-advice-rows>div:last-child .diagnosis-advice-icon{color:#fa514b;background:#fff1f2}
+.diagnosis-advice-rows>div>span:nth-child(2){font-size:12px;color:#667993}
+.diagnosis-advice-rows strong{font-size:12px;font-weight:400;line-height:1.65;color:#344d6a}
+.diagnosis-light-button{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid #cde4da;background:#f3fcf7;border-radius:6px;padding:8px 13px;font-size:12px;color:#2e8e68!important;white-space:nowrap}
+.diagnosis-light-button:hover{background:#e1f5e9}
+.diagnosis-light-button svg{width:15px;height:15px}
+.diagnosis-page-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 4px 24px}
+.diagnosis-page-heading>div>span{font-size:11px;color:#8a9bad;display:block;margin-bottom:8px}
+.diagnosis-page-heading h2{font-size:25px}
+.diagnosis-secondary{padding:20px 24px 28px}
+.diagnosis-history-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:17px}
+.diagnosis-history-stats>div{background:#fff;border:1px solid #edf2f7;border-radius:10px;padding:20px 22px}
+.diagnosis-history-stats span{display:block;font-size:12px;color:#8194a6}
+.diagnosis-history-stats strong{display:block;font-size:30px;color:#26885f;margin-top:6px}
+.diagnosis-history-stats small{font-size:12px;padding-left:9px;font-weight:400}
+.diagnosis-records{padding:18px}
+.diagnosis-record-toolbar{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:20px}
+.diagnosis-record-toolbar label{display:flex;align-items:center;gap:8px;border:1px solid #dce6ef;background:#f8fbfd;border-radius:7px;padding:7px 12px;width:min(380px,70%)}
+.diagnosis-record-toolbar label svg{color:#9cb1c1;width:16px;height:16px;flex-shrink:0}
+.diagnosis-record-toolbar input{border:0;background:transparent;outline:none;padding:0;font-size:12px;width:100%;color:#294562}
+.diagnosis-table-scroll{overflow:auto}
+.diagnosis-records table{width:100%;border-collapse:collapse;text-align:left;font-size:12px;white-space:nowrap}
+.diagnosis-records th{font-weight:500;background:#f1f6fa;color:#6b8094;padding:13px 11px}
+.diagnosis-records td{padding:13px 11px;border-bottom:1px solid #edf2f6;color:#4b647d}
+.diagnosis-records td img{width:34px;height:34px;object-fit:cover;border-radius:5px;vertical-align:middle;margin-right:9px}
+.diagnosis-records td button{background:transparent;color:#2c9a6e;padding:0}
+.diagnosis-local-note{font-size:11px;color:#97a9b7;padding-top:17px}
+.diagnosis-empty{padding:32px 15px;color:#9bacba;font-size:13px;text-align:center}
+.diagnosis-model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.diagnosis-model{padding:24px;position:relative}
+.diagnosis-model>svg{display:block;color:#35a579;width:40px;height:40px;margin-bottom:19px;background:#eaf8f0;padding:8px;border-radius:9px}
+.diagnosis-model>.diagnosis-demo-tag{position:absolute;top:26px;right:22px}
+.diagnosis-model h3{font-size:19px;margin-bottom:10px}
+.diagnosis-model>p{font-size:12px;color:#8094a8;min-height:40px}
+.diagnosis-model>div{display:flex;justify-content:space-between;gap:15px;padding:17px 0;margin-top:10px;border-top:1px solid #eef3f7;font-size:11px;color:#879aaa}
+.diagnosis-model>div strong{font-weight:400;color:#5c826f}
+.diagnosis-model>.diagnosis-light-button{width:100%}
+.diagnosis-service-note{display:flex;gap:16px;padding:22px;margin-top:18px;align-items:center}
+.diagnosis-service-note>svg{color:#3a9c75;width:34px;height:34px;flex-shrink:0}
+.diagnosis-service-note h3{font-size:15px;margin-bottom:6px}
+.diagnosis-service-note p{font-size:12px;color:#8197aa}
+.diagnosis-atlas-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.diagnosis-atlas-card{overflow:hidden;padding:0}
+.diagnosis-atlas-card>img{width:100%;height:210px;object-fit:cover;display:block}
+.diagnosis-atlas-card>div{padding:19px}
+.diagnosis-atlas-card h3{font-size:21px;margin:9px 0}
+.diagnosis-atlas-card p{font-size:12px;color:#70859b;line-height:1.9;min-height:75px;margin-bottom:17px}
+.diagnosis-type-tag{border-radius:5px;background:#fff0ee;color:#d3756a;padding:3px 9px;font-size:11px}
+.diagnosis-type-tag.pest{background:#f1edff;color:#8b6abc}
+.diagnosis-type-tag.healthy{background:#e9f8ee;color:#3a9872}
+.diagnosis-faq{padding:10px 24px}
+.diagnosis-faq details{padding:20px 0;border-bottom:1px solid #e8f0f6}
+.diagnosis-faq details:last-child{border:0}
+.diagnosis-faq summary{display:flex;align-items:center;gap:10px;font-size:14px;cursor:pointer;list-style:none}
+.diagnosis-faq summary::-webkit-details-marker{display:none}
+.diagnosis-faq summary>svg{color:#49a580;width:19px;height:19px;flex-shrink:0}
+.diagnosis-faq summary>svg:last-child{margin-left:auto;transition:transform .2s;color:#9ab2c4}
+.diagnosis-faq details[open] summary>svg:last-child{transform:rotate(90deg)}
+.diagnosis-faq details>p{font-size:13px;line-height:1.9;color:#6a8299;padding:12px 0 0 29px}
+.diagnosis-inspection-form{padding:24px}
+.diagnosis-inspection-form>h3{margin-bottom:22px}
+.diagnosis-inspection-form form{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.diagnosis-inspection-form label{display:flex;flex-direction:column;gap:9px;font-size:12px;color:#6b8396}
+.diagnosis-page input,.diagnosis-page select,.diagnosis-page textarea{color-scheme:light;color:#38526b;background:#f8fbfd;border:1px solid #d8e5ee;border-radius:6px;padding:9px 11px;font-size:12px}
+.diagnosis-page option{background:#fff;color:#38526b}
+.diagnosis-inspection-notes{grid-column:1/-1}
+.diagnosis-inspection-notes textarea{height:120px;resize:vertical;font:inherit}
+.diagnosis-inspection-form .diagnosis-green-button{justify-self:start}
+.diagnosis-inspection-list{margin-top:20px;padding:24px}
+.diagnosis-inspection-list h3 small{font-size:12px;font-weight:400;margin-left:8px}
+.diagnosis-inspection-list article{border-bottom:1px solid #e9f0f5;padding:19px 0}
+.diagnosis-inspection-list article:last-child{border:0}
+.diagnosis-inspection-list article>div{display:flex;justify-content:space-between;gap:15px;font-size:13px}
+.diagnosis-inspection-list article>div>span{font-size:11px;color:#93a9b9}
+.diagnosis-inspection-list article p{font-size:12px;line-height:1.8;color:#6b8499;margin-top:9px;white-space:pre-wrap}
+.diagnosis-toast{position:fixed;left:50%;bottom:25px;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 32px);padding:12px 20px;border-radius:8px;box-shadow:0 5px 30px #173b4133;background:#153e32;color:#eefff6;font-size:12px}
+.diagnosis-toast svg{width:17px;height:17px;flex-shrink:0;color:#7aefbd}
+.diagnosis-dialog-backdrop{position:fixed;inset:0;z-index:40;display:grid;place-items:center;background:#10302877;backdrop-filter:blur(4px);padding:20px}
+.diagnosis-dialog{width:min(700px,100%);max-height:85vh;overflow:auto;border-radius:13px;background:white;padding:20px 24px;color:#24415b;box-shadow:0 20px 80px #103c4833}
+.diagnosis-dialog>header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-bottom:17px;border-bottom:1px solid #edf2f6;margin-bottom:20px}
+.diagnosis-dialog>header h2{font-size:19px;white-space:normal}
+.diagnosis-dialog>header button{display:grid;place-items:center;background:#f1f5f7;color:#7b93a4;border-radius:50%;width:29px;height:29px;flex-shrink:0}
+.diagnosis-dialog>header svg{width:18px;height:18px}
+.diagnosis-dialog-image{display:block;width:100%;max-height:65vh;object-fit:contain;border-radius:8px}
+.diagnosis-plan-summary{display:flex;align-items:center;gap:13px;background:#ecf9f1;border-radius:8px;padding:16px;color:#268961;margin-bottom:16px}
+.diagnosis-plan-summary>svg{width:24px;height:24px;flex-shrink:0}
+.diagnosis-plan-summary strong{font-size:15px}
+.diagnosis-plan-summary p{font-size:11px;color:#749885;margin-top:4px}
+.diagnosis-plan-row{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:16px 0;border-bottom:1px solid #eaf0f5;font-size:12px;line-height:1.8}
+.diagnosis-plan-row>span{color:#88a0b4;flex-shrink:0}
+.diagnosis-plan-row>strong{font-weight:400;text-align:right}
+.diagnosis-dialog>.diagnosis-green-button{margin-top:20px}
+@media(min-width:1650px){.diagnosis-top{grid-template-columns:.68fr 1.04fr}.diagnosis-upload-zone{height:250px}.diagnosis-examples img{height:106px}.diagnosis-result-image{height:280px}.diagnosis-result-summary{padding:22px}.diagnosis-description{font-size:14px}.diagnosis-result-summary h3{font-size:31px}.diagnosis-confidence>strong{font-size:43px}.diagnosis-analysis-tile>img,.diagnosis-no-analysis{height:131px}.diagnosis-similar img{height:88px}.diagnosis-candidate-row{min-height:72px}.diagnosis-candidate-name strong{font-size:14px}.diagnosis-advice-rows>div{min-height:61px}.diagnosis-advice-rows strong{font-size:13px}.diagnosis-environment-grid{gap:45px 18px;margin:15px 0 43px}.diagnosis-risk-box p{font-size:13px}.diagnosis-advice-tabs button{font-size:13px}}
+@media(max-width:1400px){.topbar--diagnosis nav button{padding:0 8px;font-size:12px;gap:4px}.topbar--diagnosis nav button svg{width:14px;height:14px}.diagnosis-page{grid-template-columns:170px minmax(0,1fr)}.diagnosis-sidebar nav button{padding:12px;gap:10px;font-size:13px}.diagnosis-sidebar h2{font-size:16px}.diagnosis-content{padding:12px}.diagnosis-top{grid-template-columns:minmax(310px,.7fr) minmax(475px,1.04fr);gap:10px}.diagnosis-card{padding:12px}.diagnosis-card-heading h2{font-size:17px;gap:9px}.diagnosis-tabs button{font-size:11px;padding:8px 4px}.diagnosis-upload-zone{height:196px}.diagnosis-upload-button>strong{font-size:14px}.diagnosis-upload-button>span:not(.diagnosis-cloud){font-size:11px}.diagnosis-examples{gap:6px}.diagnosis-examples img{height:77px}.diagnosis-examples span{font-size:10px}.diagnosis-result-image{height:220px}.diagnosis-result-main{gap:10px;grid-template-columns:.9fr 1fr}.diagnosis-result-summary{padding:11px}.diagnosis-result-label{font-size:14px;gap:9px;margin-bottom:8px}.diagnosis-result-summary h3{font-size:23px}.diagnosis-confidence{font-size:17px}.diagnosis-confidence>strong{font-size:30px}.diagnosis-description{font-size:11px;line-height:1.85}.diagnosis-analysis-tools{gap:5px}.diagnosis-analysis-tile,.diagnosis-similar{padding:6px}.diagnosis-analysis-tile strong,.diagnosis-similar>strong{font-size:11px}.diagnosis-analysis-tile>img,.diagnosis-no-analysis{height:105px}.diagnosis-bottom{gap:10px;grid-template-columns:1.06fr .9fr 1.12fr}.diagnosis-candidate-head,.diagnosis-candidate-row{grid-template-columns:29px minmax(0,1fr) 71px;gap:5px;padding:8px 6px}.diagnosis-candidate-name{gap:6px}.diagnosis-candidate-name img{width:32px;height:37px}.diagnosis-candidate-name strong{font-size:10px}.diagnosis-candidate-score{font-size:13px}.diagnosis-candidate-head{font-size:11px}.diagnosis-candidate-row{min-height:57px}.diagnosis-advice .diagnosis-card-heading{flex-wrap:wrap;min-height:70px}.diagnosis-advice .diagnosis-card-heading h2{width:100%}.diagnosis-advice .diagnosis-card-heading .diagnosis-green-button{margin-left:auto;padding:5px 11px;font-size:11px}.diagnosis-advice-tabs button{font-size:10px}.diagnosis-advice-rows>div{grid-template-columns:37px 59px minmax(0,1fr);gap:6px;min-height:43px}.diagnosis-advice-icon{width:37px;height:43px}.diagnosis-advice-icon svg{width:23px;height:23px}.diagnosis-advice-rows>div>span:nth-child(2){font-size:10px}.diagnosis-advice-rows strong{font-size:10px}.diagnosis-environment-grid{gap:30px 8px;padding:0;margin:8px 0 24px}.diagnosis-environment-grid>div{gap:6px}.diagnosis-condition-icon{width:38px;height:44px}.diagnosis-environment-grid strong{font-size:17px}.diagnosis-environment-grid small{font-size:10px}.diagnosis-condition-icon svg{width:25px;height:25px}.diagnosis-conditions .diagnosis-tabs button{font-size:11px}.diagnosis-risk-box{padding:11px 9px}.diagnosis-risk-box h3{font-size:12px;gap:4px}.diagnosis-risk-box p{font-size:11px;padding-left:20px}.diagnosis-risk-box h3>span{font-size:9px;padding:1px 5px}}
+@media(max-width:1100px){.topbar--diagnosis nav button{font-size:12px;padding:0 12px}.diagnosis-top{grid-template-columns:1fr}.diagnosis-page{grid-template-columns:165px minmax(0,1fr)}.diagnosis-card{padding:15px}.diagnosis-card-heading h2{font-size:18px}.diagnosis-input .diagnosis-upload-zone{height:180px}.diagnosis-examples img{height:100px}.diagnosis-examples span{font-size:12px}.diagnosis-input .diagnosis-tabs button{font-size:13px}.diagnosis-result-main{grid-template-columns:1fr 1.1fr}.diagnosis-result-image{height:235px}.diagnosis-result-summary{padding:18px}.diagnosis-description{font-size:12px}.diagnosis-confidence>strong{font-size:35px}.diagnosis-analysis-tile>img,.diagnosis-no-analysis{height:125px}.diagnosis-similar img{height:87px}.diagnosis-bottom{grid-template-columns:1fr 1fr}.diagnosis-advice{grid-column:1/-1}.diagnosis-advice .diagnosis-card-heading{min-height:35px;flex-wrap:nowrap}.diagnosis-advice .diagnosis-card-heading h2{width:auto}.diagnosis-advice .diagnosis-card-heading .diagnosis-green-button{padding:7px 16px}.diagnosis-advice-tabs button{font-size:12px}.diagnosis-advice-rows>div{grid-template-columns:49px 90px minmax(0,1fr);gap:10px;min-height:50px}.diagnosis-advice-icon{width:49px;height:50px}.diagnosis-advice-rows>div>span:nth-child(2){font-size:12px}.diagnosis-advice-rows strong{font-size:12px}.diagnosis-candidate-name strong{font-size:11px}.diagnosis-candidate-name img{height:40px;width:33px}.diagnosis-candidate-row{min-height:61px}.diagnosis-model-grid{grid-template-columns:1fr}.diagnosis-atlas-grid{grid-template-columns:repeat(2,1fr)}.diagnosis-secondary{padding:20px}.diagnosis-service-note p{line-height:1.8}.diagnosis-model p{min-height:0}}
+@media(max-width:700px){.topbar--diagnosis nav button{font-size:11px;padding:0 10px}.topbar--diagnosis nav button svg{display:none}.diagnosis-page{display:flex;flex-direction:column;min-height:calc(100vh - 90px)}.diagnosis-sidebar{padding:8px 7px;border-right:0;border-bottom:1px solid #dfeaf2;gap:0;display:block}.diagnosis-sidebar h2,.diagnosis-side-divider,.diagnosis-side-note{display:none}.diagnosis-sidebar nav{display:flex;flex-direction:row;gap:4px;overflow:auto;scrollbar-width:none}.diagnosis-sidebar nav button{gap:6px;padding:9px 10px;font-size:11px;flex-shrink:0}.diagnosis-sidebar nav svg{width:15px;height:15px}.diagnosis-sidebar nav[aria-label='诊断相关工具']{margin-top:3px}.diagnosis-sidebar nav[aria-label='诊断相关工具'] button{padding:5px 10px;font-size:10px;color:#86a0b4}.diagnosis-content{padding:9px;max-width:100%}.diagnosis-card{padding:12px;border-radius:10px}.diagnosis-card-heading{margin-bottom:11px;min-height:30px}.diagnosis-card-heading h2{font-size:17px;gap:9px}.diagnosis-card-heading h2>b{width:28px;height:28px;font-size:20px}.diagnosis-input .diagnosis-tabs button{font-size:11px;padding:8px 3px}.diagnosis-input .diagnosis-upload-zone{height:180px}.diagnosis-upload-button>strong{font-size:14px}.diagnosis-upload-button>span:not(.diagnosis-cloud){font-size:11px}.diagnosis-examples{gap:5px}.diagnosis-examples img{height:73px}.diagnosis-examples span{font-size:10px}.diagnosis-example-heading{margin-top:15px;font-size:12px}.diagnosis-tabs{margin-bottom:12px}.diagnosis-result-main{grid-template-columns:1fr;gap:9px}.diagnosis-result-image{height:235px}.diagnosis-result-summary{padding:16px}.diagnosis-result-summary h3{font-size:25px}.diagnosis-confidence{font-size:19px;margin-bottom:8px}.diagnosis-confidence>strong{font-size:36px}.diagnosis-description{font-size:12px;line-height:1.8}.diagnosis-analysis-tools{grid-template-columns:repeat(3,1fr);gap:6px}.diagnosis-analysis-tile>img,.diagnosis-no-analysis{height:85px}.diagnosis-analysis-tile strong{font-size:11px}.diagnosis-similar{grid-column:1/-1}.diagnosis-similar>strong{font-size:12px}.diagnosis-similar img{height:77px}.diagnosis-similar>div{gap:8px}.diagnosis-similar>div>button{flex:0 0 26%}.diagnosis-similar .diagnosis-case-next{flex:1}.diagnosis-pending{min-height:250px;padding:20px}.diagnosis-pending p{font-size:12px}.diagnosis-bottom{grid-template-columns:1fr;gap:10px;margin-top:10px}.diagnosis-advice{grid-column:auto}.diagnosis-candidate-head,.diagnosis-candidate-row{grid-template-columns:34px minmax(0,1fr) 95px;padding:9px 10px;gap:8px}.diagnosis-candidate-head{font-size:12px}.diagnosis-candidate-name img{width:41px;height:44px}.diagnosis-candidate-name strong{font-size:12px}.diagnosis-candidate-row{min-height:63px}.diagnosis-candidate-score{font-size:15px}.diagnosis-environment-grid{padding:0 6px;gap:27px 20px;margin:8px 0 20px}.diagnosis-condition-icon{width:47px;height:49px}.diagnosis-environment-grid strong{font-size:21px}.diagnosis-environment-grid small{font-size:11px}.diagnosis-conditions .diagnosis-tabs button{font-size:12px}.diagnosis-risk-box{padding:12px}.diagnosis-risk-box h3{font-size:14px}.diagnosis-risk-box p{font-size:12px}.diagnosis-advice .diagnosis-card-heading h2{font-size:16px}.diagnosis-advice .diagnosis-card-heading .diagnosis-green-button{font-size:10px;padding:6px 9px}.diagnosis-advice-tabs button{font-size:11px;padding:8px 4px}.diagnosis-advice-rows>div{grid-template-columns:39px 65px minmax(0,1fr);gap:6px;min-height:51px}.diagnosis-advice-icon{width:39px;height:51px}.diagnosis-advice-rows>div>span:nth-child(2){font-size:11px}.diagnosis-advice-rows strong{font-size:11px}.diagnosis-demo-tag{font-size:9px;padding:3px 7px}.diagnosis-secondary{padding:14px 10px}.diagnosis-page-heading{padding:4px 2px 17px;gap:9px}.diagnosis-page-heading h2{font-size:22px}.diagnosis-page-heading .diagnosis-light-button{font-size:10px;padding:6px 9px}.diagnosis-page-heading>div>span{font-size:10px}.diagnosis-history-stats{gap:7px;margin-bottom:10px}.diagnosis-history-stats>div{padding:12px}.diagnosis-history-stats span{font-size:10px}.diagnosis-history-stats strong{font-size:25px}.diagnosis-history-stats small{font-size:10px;padding-left:5px}.diagnosis-records{padding:12px}.diagnosis-record-toolbar{gap:7px}.diagnosis-record-toolbar label{padding:7px;width:65%}.diagnosis-record-toolbar input{font-size:10px}.diagnosis-record-toolbar .diagnosis-green-button{font-size:10px;padding:7px 8px}.diagnosis-record-toolbar .diagnosis-green-button svg{width:13px;height:13px}.diagnosis-atlas-grid{grid-template-columns:1fr;gap:12px}.diagnosis-atlas-card>img{height:200px}.diagnosis-atlas-card>div{padding:16px}.diagnosis-atlas-card p{min-height:0}.diagnosis-model{padding:22px}.diagnosis-service-note{padding:16px;gap:12px}.diagnosis-faq{padding:5px 15px}.diagnosis-faq summary{font-size:12px;gap:8px}.diagnosis-faq details>p{font-size:11px;padding-left:26px}.diagnosis-inspection-form{padding:16px}.diagnosis-inspection-form form{grid-template-columns:1fr;gap:14px}.diagnosis-inspection-form .diagnosis-green-button{width:100%}.diagnosis-inspection-list{padding:16px}.diagnosis-dialog-backdrop{padding:13px}.diagnosis-dialog{padding:16px}.diagnosis-dialog>header h2{font-size:17px}.diagnosis-plan-row{gap:16px;font-size:11px}.diagnosis-toast{font-size:11px;padding:10px 13px;bottom:16px}}
