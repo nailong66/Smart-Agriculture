@@ -1,0 +1,101 @@
+/* The redesigned rows share the existing map and monitoring column widths. */
+.dashboard{grid-template-rows:auto auto auto}
+.dashboard>.left-column{grid-row:1/4}
+.home-overview{grid-column:2/4;display:grid;grid-template-columns:subgrid;gap:12px;min-width:0;align-items:start}
+.home-overview>.map-panel{height:100%;min-width:0}
+.home-overview .photo-grid{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:minmax(0,1fr)}
+.home-overview .photo-grid img{object-fit:contain;background:#092a3b}
+@media(min-width:1101px){
+ .home-overview>.right-column{align-self:stretch}
+ .home-overview .environment{flex-shrink:0}
+ .home-overview .recognition{display:flex;flex-direction:column;flex:1;height:auto;min-height:183px}
+ .home-overview .recognition .panel-heading,.home-overview .recognition .tabs{flex-shrink:0}
+ .home-overview .photo-grid{flex:1 1 0;min-height:0}
+ .home-overview .photo-grid button{display:grid;grid-template-rows:minmax(0,1fr) auto auto;gap:4px;min-height:0}
+ .home-overview .photo-grid img{height:100%;min-height:0}
+ .home-overview .photo-grid strong{margin-top:0}
+}
+@media(min-width:1500px){.home-overview .recognition{min-height:195px}}
+.modal-photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.modal-photos figure{min-width:0;margin:0}
+.modal-photos img{width:100%;object-fit:contain;background:#092a3b}
+.modal-photos figcaption{padding-top:7px;text-align:center;font-size:12px;color:#e0eef6}
+.modal-photos figcaption small{display:block;margin-top:4px;font-size:10px;color:#9bb8c9}
+.modal-photos--single{grid-template-columns:minmax(0,1fr)}
+.modal-photos--single img{height:min(48vh,360px);aspect-ratio:auto}
+.home-decision,.home-feedback{grid-column:2/4;display:grid;gap:12px;min-width:0}
+.home-decision{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}
+.home-feedback{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.home-decision>.trend{min-width:0;height:100%;min-height:269px}
+.home-decision>.advice{min-width:0;min-height:270px}
+.home-decision .trend .panel-heading{height:68px;flex-wrap:wrap;padding-top:5px;padding-bottom:6px}
+.home-decision .trend h2{width:100%}
+.home-decision .trend .compact{margin:0}
+.home-decision .trend .chart{height:calc(100% - 68px)}
+.home-decision .advice-body{background:linear-gradient(115deg,#f2fcff,#eaf6fd);margin:0 11px 11px}
+.home-decision .advice-title{display:flex;flex-wrap:nowrap;justify-content:flex-start;padding:0;background:transparent}
+.home-decision .advice-title>strong{width:auto;max-width:100%;background:linear-gradient(105deg,#ffcfbf,#ff7d6b 55%,#f35b52);color:#70251f;border-radius:0 0 20px 0;padding:10px 15px;line-height:1.45;font-size:16px}
+.home-decision .advice-title>strong>span{color:#fff;font-weight:700}
+.home-decision .advice-title--medium>strong{background:#fff0cc;color:#745512}
+.home-decision .advice-title--medium>strong>span{color:#8c640b}
+.home-decision .advice-title--low>strong{background:#d5f4e4;color:#21634b}
+.home-decision .advice-title--low>strong>span{color:#227454}
+.home-decision .advice-grid{grid-template-columns:1fr 1fr;gap:16px 22px;padding:14px}
+.home-decision .advice-grid>div{gap:12px;align-items:center}
+.home-decision .advice-icon{width:48px;height:48px;border-radius:7px;background:#d3f4f1}
+.home-decision .advice-icon svg{width:30px;height:30px}
+.home-decision .advice-grid small{font-size:11px;margin-bottom:5px}
+.home-decision .advice-grid strong{font-size:12px;line-height:1.6}
+.home-feedback>.feedback-photos{grid-column:auto;min-width:0;min-height:180px}
+.home-feedback .panel-heading{height:40px;padding:0 12px}
+.home-feedback h2{font-size:17px}
+.home-feedback .comparison{gap:8px;padding:0 12px 12px}
+.home-feedback .comparison img{height:clamp(86px,6.2vw,120px)}
+.home-feedback .comparison span{font-size:11px;line-height:1.5;white-space:normal;margin-top:7px}
+@media(min-width:1500px){.home-decision>.trend{min-height:285px}}
+@media(max-width:1350px){
+ .home-overview,.home-decision,.home-feedback{gap:9px}
+ .home-decision .advice-grid{gap:12px;padding:12px}
+ .home-decision .advice-grid>div{gap:9px}
+ .home-decision .advice-icon{width:40px;height:40px}
+ .home-decision .advice-grid strong{font-size:11px}
+ .home-decision .advice-title>strong{font-size:13px;padding:10px 12px}
+ .home-feedback .comparison span{font-size:10px}
+}
+@media(max-width:1100px){
+ .home-overview,.home-decision,.home-feedback{grid-column:2;grid-template-columns:minmax(0,1fr)}
+ .home-overview>.right-column{grid-column:auto}
+ .home-overview .recognition{height:auto;min-height:190px}
+ .home-overview .photo-grid img{height:auto;aspect-ratio:4/3}
+ .home-decision>.advice{grid-column:auto}
+ .home-decision .trend .panel-heading{height:65px}
+ .home-decision .trend .chart{height:calc(100% - 65px)}
+ .home-decision .advice-grid strong{font-size:12px}
+ .home-feedback .comparison img{height:90px}
+ .home-feedback>.last-year-panel{min-height:205px}
+}
+@media(min-width:701px) and (max-width:1100px){
+ .home-overview .recognition .tabs button{padding:5px 12px}
+ .home-overview .photo-grid small{display:block;line-height:1.4;margin-top:3px}
+}
+@media(max-width:700px){
+ .modal-photos:not(.modal-photos--single){grid-template-columns:repeat(2,minmax(0,1fr))}
+ .home-overview{display:contents}
+ .home-overview>.map-panel{order:1;height:auto}
+ .home-overview>.right-column{order:3;gap:10px}
+ .home-decision{display:contents}
+ .home-decision>.trend{order:1;height:260px;min-height:0}
+ .home-decision>.advice{order:3}
+ .home-feedback{order:5;gap:10px}
+ .home-decision .advice-title>strong{font-size:13px}
+ .home-decision .advice-grid{gap:14px 10px;padding:12px 10px}
+ .home-decision .advice-grid>div{gap:8px;align-items:flex-start}
+ .home-decision .advice-icon{width:35px;height:38px}
+ .home-decision .advice-icon svg{width:24px;height:24px}
+ .home-decision .advice-grid small{font-size:10px}
+ .home-decision .advice-grid strong{font-size:11px}
+ .home-feedback .comparison{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}
+ .home-feedback .comparison img{height:105px}
+ .home-feedback .comparison span{font-size:11px}
+ .home-feedback h2{font-size:16px}
+}

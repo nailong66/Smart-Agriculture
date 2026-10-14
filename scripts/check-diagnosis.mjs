@@ -1,3 +1,4 @@
+import { ensureDemoLogin } from './demo-login.mjs';
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
 import { mkdir, readFile } from 'node:fs/promises';
@@ -9,6 +10,7 @@ page.on('pageerror',error=>errors.push(error.message));
 page.on('request',request=>{ if(['POST','PUT','PATCH'].includes(request.method())) writes.push(request.url()); });
 try {
  await page.goto('http://localhost:5173/#/diagnosis');
+ await ensureDemoLogin(page);
  await page.locator('.diagnosis-result-summary h3').waitFor();
  await page.waitForTimeout(700);
  assert.equal(await page.locator('.diagnosis-result-summary h3').innerText(),'炭疽病');
@@ -73,7 +75,8 @@ try {
  assert.equal(await page.locator('.diagnosis-result-summary h3').innerText(),'茶尺蠖');
  await page.locator('.topbar nav').getByRole('button',{name:'首页',exact:true}).click();
  await page.locator('.dashboard').waitFor();
- await page.locator('.entry-grid').getByRole('button',{name:'虫情诊断',exact:true}).click();
+ await page.locator('.entry-grid').getByRole('button',{name:'病情/虫情诊断',exact:true}).click();
+ await page.locator('.diagnosis-sidebar').getByRole('button',{name:'虫害识别',exact:true}).click();
  assert.match(page.url(),/#\/diagnosis\/pests/);
  assert.equal(await page.locator('.diagnosis-result-summary h3').innerText(),'茶小绿叶蝉');
  await page.locator('.diagnosis-examples button').filter({hasText:'炭疽病'}).click();

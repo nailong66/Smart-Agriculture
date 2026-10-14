@@ -85,7 +85,7 @@ const adviceRows = computed(() => {
   ['注意事项','避开高温强光和降雨，按产品标签规范施用',TriangleAlert],
  ];
 });
-const forecast = computed(() => ({ color:['#2da276'],tooltip:{trigger:'axis',valueFormatter:value=>`${value}%`},grid:{left:32,right:14,top:24,bottom:30},xAxis:{type:'category',data:['未来1天','未来2天','未来3天'],axisLine:{lineStyle:{color:'#d9e5ee'}},axisTick:{show:false},axisLabel:{color:'#657b91',fontSize:11}},yAxis:{type:'value',max:100,axisLabel:{color:'#8397aa',fontSize:10,formatter:'{value}%'},splitLine:{lineStyle:{color:'#e9f0f5'}}},series:[{type:'bar',barWidth:30,data:sample.value.scores,itemStyle:{borderRadius:[5,5,0,0]},label:{show:true,position:'top',color:'#278b64',formatter:'{c}%'}}] }));
+const forecast = computed(() => ({ color:['#35e3a3'],tooltip:{trigger:'axis',backgroundColor:'#102d40',borderColor:'#29536b',textStyle:{color:'#edf7ff'},valueFormatter:value=>`${value}%`},grid:{left:32,right:14,top:24,bottom:30},xAxis:{type:'category',data:['未来1天','未来2天','未来3天'],axisLine:{lineStyle:{color:'#33566b'}},axisTick:{show:false},axisLabel:{color:'#b9cddd',fontSize:11}},yAxis:{type:'value',max:100,axisLabel:{color:'#b9cddd',fontSize:10,formatter:'{value}%'},splitLine:{lineStyle:{color:'#1a3b50',type:'dashed'}}},series:[{type:'bar',barWidth:30,data:sample.value.scores,itemStyle:{borderRadius:[5,5,0,0]},label:{show:true,position:'top',color:'#68e8bc',formatter:'{c}%'}}] }));
 function download(text,name,type='text/plain;charset=utf-8') { const url=URL.createObjectURL(new Blob([text],{type})); const anchor=document.createElement('a');anchor.href=url;anchor.download=name;anchor.click();setTimeout(()=>URL.revokeObjectURL(url),1000); }
 function exportPlan() { download(`茶园病虫害防控方案（演示）\n生成时间：${timestamp()}\n参考示例：${sample.value.name}\n示例置信度：${sample.value.confidence}%\n\n${adviceRows.value.map(([label,value])=>`${label}：${value}`).join('\n')}\n\n本方案基于示例数据，上传图片未进行真实模型识别。`,'茶园防控方案.txt'); }
 function exportHistory() { const quote=value=>`"${String(value).replaceAll('"','""')}"`; download('\ufeff'+[['时间','文件名','结果','置信度','来源'],...filteredHistory.value.map(row=>[row.time,row.fileName,getSample(row.sampleId).name,`${row.confidence}%`,row.source])].map(row=>row.map(quote).join(',')).join('\r\n'),'诊断历史.csv','text/csv;charset=utf-8'); }
@@ -105,8 +105,8 @@ const faqs = [
 
 <template>
  <main class="diagnosis-page">
+  <div class="diagnosis-main-heading"><h2><span aria-hidden="true"/>病情/虫情诊断</h2></div>
   <aside class="diagnosis-sidebar">
-   <h2>病情/虫情诊断</h2>
    <nav aria-label="诊断功能"><button v-for="[id,label,icon] in sidebar" :key="id" :class="{active:view===id}" @click="selectView(id)"><component :is="icon"/><span>{{label}}</span></button></nav>
    <div class="diagnosis-side-divider"/><h2>相关工具</h2>
    <nav aria-label="诊断相关工具"><button v-for="[id,label,icon] in tools" :key="id" :class="{active:view===id}" @click="selectView(id)"><component :is="icon"/><span>{{label}}</span></button></nav>

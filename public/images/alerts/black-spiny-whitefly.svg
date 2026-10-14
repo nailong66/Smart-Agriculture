@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">黑刺粉虱叶背虫体示意</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#253b1e"/><stop offset="1" stop-color="#718145"/></linearGradient>
+    <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#bad071"/><stop offset=".5" stop-color="#87ac4d"/><stop offset="1" stop-color="#3e692e"/></linearGradient>
+    <radialGradient id="body"><stop stop-color="#65594c"/><stop offset=".5" stop-color="#302d27"/><stop offset="1" stop-color="#111b16"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+    <g id="nymph">
+      <path d="m-5-4-3-3m4 0-2-4m4 0-1-4m3 1 1-4m2 4 2-3m1 5 3-2m-1 4 4-1m-3 3 4 1m-5 2 3 3m-5 0 1 4m-4-1-1 4m-1-4-3 3m0-5-4 1m2-4-4-1" stroke="#eee8ce" stroke-width="1" stroke-linecap="round"/>
+      <ellipse rx="6" ry="7" fill="url(#body)" stroke="#ddd6ad" stroke-width=".65"/>
+      <path d="M-2-4q3-2 5 1" fill="none" stroke="#a69b75" stroke-width="1" opacity=".6"/>
+    </g>
+  </defs>
+  <path fill="url(#background)" d="M0 0h120v120H0z"/>
+  <g opacity=".55" filter="url(#soft)" fill="#a9bf66"><ellipse cx="5" cy="27" rx="20" ry="40"/><ellipse cx="116" cy="94" rx="23" ry="38"/></g>
+  <path d="M80 7C99 28 105 54 92 78S62 105 30 111C21 85 15 59 30 37S57 15 80 7Z" fill="#193f25" opacity=".45" transform="translate(3 4)"/>
+  <path d="M80 5C98 26 104 52 91 76S62 103 30 110C19 87 16 59 30 36S57 14 80 5Z" fill="url(#leaf)" stroke="#c1d479" stroke-width="1.2"/>
+  <g stroke="#d2dd99" fill="none" stroke-linecap="round"><path d="M79 10 27 117" stroke-width="2"/><path d="m66 36-27-13m27 13 22-9M56 58 28 42m28 16 40-11M44 81 24 61m20 20 41-14M34 101 26 85m8 16 32-10" opacity=".6"/></g>
+  <g><use href="#nymph" transform="translate(45 42) rotate(-30)"/><use href="#nymph" transform="translate(73 34) rotate(30) scale(.85)"/><use href="#nymph" transform="translate(74 63) rotate(35)"/><use href="#nymph" transform="translate(39 72) rotate(-20) scale(.9)"/><use href="#nymph" transform="translate(57 86) rotate(22) scale(.8)"/><use href="#nymph" transform="translate(56 58) rotate(12) scale(.6)"/></g>
+</svg>

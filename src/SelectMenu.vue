@@ -1,5 +1,5 @@
 <script setup>
-import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue';
+import { computed, nextTick, onBeforeUnmount, onDeactivated, onMounted, ref } from 'vue';
 import { Check, ChevronDown, Search } from 'lucide-vue-next';
 
 const props = defineProps({
@@ -75,10 +75,11 @@ onBeforeUnmount(() => {
   window.removeEventListener('resize', reposition);
   window.removeEventListener('scroll', reposition, true);
 });
+onDeactivated(() => close());
 </script>
 
 <template>
-  <button ref="trigger" :class="['select-trigger', `select-trigger--${variant}`, { expanded }]"
+  <button ref="trigger" type="button" :class="['select-trigger', `select-trigger--${variant}`, { expanded }]"
     role="combobox" :aria-label="label" :aria-expanded="expanded" :aria-controls="`${id}-list`" aria-haspopup="listbox"
     @click="expanded ? close() : show()" @keydown.down.prevent="show()" @keydown.up.prevent="show()">
     <span v-if="$slots.icon" class="select-trigger-icon"><slot name="icon"/></span>
